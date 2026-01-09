@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>SAE S1.03 - Virtualisation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="nav">
+        <a href="Accueil.html" class="nav-item">Accueil</a>
+        <span class="separator">◆</span>
+        <a href="virtualisation.html" class="nav-item">Virtualisation</a>
+        <span class="separator">◆</span>
+        <a href="commande-apache.html" class="nav-item">Commande & Apache</a>
+        <span class="separator">◆</span>
+        <a href="gantt.html" class="nav-item">Diagramme de Gantt</a>
+    </nav>
+</header>
+
+<main class="container">
+    <h1>Virtualisation</h1>
+    <div class="ligne"></div>
+
+    <h2>Définition de la virtualisation :</h2>
+    <p>
+        La virtualisation est une technologie qui permet de créer une version virtuelle de
+        ressources physiques, comme des serveurs, du stockage, des réseaux ou des systèmes
+        d'exploitation. Elle repose sur un hyperviseur, qui agit comme une couche intermédiaire
+        entre le matériel physique et les systèmes virtuels, permettant d'exécuter plusieurs
+        environnements isolés sur une seule machine.
+    </p>
+
+    <h2>Différence entre émulateur, simulateur et virtualisation :</h2>
+    <p>
+        Un émulateur reproduit entièrement un système cible, tandis qu’un simulateur
+        imite seulement son comportement. La virtualisation permet d’exécuter plusieurs
+        systèmes sur une même machine.Par exemple, un émulateur Android permet de lancer des
+        applications Android sur un ordinateur.
+    </p>
+
+    <p>
+        Un simulateur imite uniquement le comportement ou les fonctions d’un système sans
+        chercher à reproduire fidèlement le matériel sous-jacent. Il est souvent utilisé pour
+        tester des processus dans un environnement simplifié, comme un simulateur de vol
+        pour former des pilotes.
+    </p>
+
+    <p>
+        Un outil de virtualisation permet de créer plusieurs environnements virtuels sur une
+        seule machine physique. Ces environnements fonctionnent de manière isolée et
+        partagent les ressources matérielles, comme dans le cas de logiciels comme VMware
+        ou VirtualBox.
+    </p>
+
+    <h2>Types de virtualisation :</h2>
+
+    <div class="table-responsive">
+        <table class="table table-dark table-bordered align-middle">
+            <thead>
+            <tr>
+                <th>Outil</th>
+                <th>Type de virtualisation</th>
+                <th>Hyperviseur</th>
+                <th>Caractéristiques</th>
+            </tr>
+            </thead>
+            <tbody>
+            <tr>
+                <td>VirtualBox</td>
+                <td>Type 2</td>
+                <td>Hyperviseur de type 2</td>
+                <td>Fonctionne au-dessus d’un OS hôte</td>
+            </tr>
+            <tr>
+                <td>VMware</td>
+                <td>Type 2</td>
+                <td>Hyperviseur de type 2</td>
+                <td>Permet plusieurs systèmes invités</td>
+            </tr>
+            <tr>
+                <td>Stratus</td>
+                <td>Type 1</td>
+                <td>Hyperviseur de type 1</td>
+                <td>Fonctionne directement sur le matériel</td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2> Forme/lieu de sauvegarde de la machine virtuelle créée : </h2>
+
+    <p>
+        VirtualBox : Les machines virtuelles sont sauvegardées sous forme de fichiers de
+        disque virtuel (.vdi) et de fichiers de configuration (.vbox). Des snapshots
+        peuvent être créés pour capturer l'état d'une VM à un moment donné. Les
+        fichiers sont généralement stockés sur le disque local ou un stockage externe.
+    </p>
+
+    <p>
+        VMware : Utilise des fichiers de disque virtuel (.vmdk) et de configuration (.vmx),
+        avec la possibilité de créer des snapshots pour sauvegarder l'état d'une VM. Les
+        fichiers peuvent être stockés localement ou dans un stockage en réseau, avec
+        des outils comme vSphere pour gérer les sauvegardes dans des environnements
+        d’entreprise.
+    </p>
+
+    <p>
+        Stratus : Sauvegarde les fichiers de configuration et les disques virtuels, et utilise
+        des mécanismes de réplication et des clones pour garantir la haute
+        disponibilité. Les sauvegardes peuvent être stockées sur des solutions de
+        stockage local ou en réseau, avec une forte redondance pour assurer la
+        tolérance aux pannes.
+    </p>
+
+    <p>
+        En conclusion, VirtualBox, VMware et Stratus offrent différentes options de
+        sauvegarde adaptées à leurs besoins et environnements. VirtualBox et VMware
+        utilisent des fichiers de disque virtuel et des snapshots, stockés localement ou
+        en réseau. Stratus, axé sur la haute disponibilité, propose des mécanismes de
+        réplication et de clonage pour assurer la continuité des services et la tolérance
+        aux pannes.
+    </p>
+</main>
+
+<footer>
+    © 2025 - Réalisé par SIVAKUMAR Arvinth, MANGUY Lucas, LESCIEUX Navid
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
